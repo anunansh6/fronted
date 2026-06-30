@@ -1,0 +1,8 @@
+.sec1{
+    width: 100%;
+    height: 550px;
+    position: absolute;
+    overflow: hidden;
+    animation: 5s infinite;
+    background-image: url(./beautiful-nature-image-summer-flowers-in-sunlit-forest-free-image.webp);
+}

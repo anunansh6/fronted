@@ -1,0 +1,45 @@
+.section1{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(244,110,134);
+    color: white;
+}
+.innersec2{
+    width: 100%;
+    height: 500px;
+    color: black;
+}
+.subsec1{
+    width:30%;
+    height: 400px;
+    float: left;
+    background-color:rgb(246,198,50);
+    margin: 20px;
+    background-image: url(./boyphoto.jpg);
+    background-size: cover;
+}
+.subsec2{
+    width:30%;
+    height: 400px;
+    float: left;
+    background-color:rgb(255,118,164);
+    margin: 20px;
+    background-image: url(./girl_photo.jpg);
+    background-size: cover;
+
+
+}
+.subsec3{
+    width:30%;
+    height: 400px;
+    float: left;
+    background-color:rgb(246,198,50);
+    margin: 20px;
+    background-image: url(./girl_second.jpg);
+    background-size: cover;
+
+}
+.btn{
+    height: 10x;
+    width: 100px;
+}

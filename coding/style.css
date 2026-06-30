@@ -1,0 +1,384 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.header{
+    width: 100%;
+    height: 150px;
+    position: sticky;
+    top: 0px;
+    z-index: 1000;
+    background-color: white;
+}
+.headerBox1{
+    width: 40%;
+    height: 150px;
+    float: left;
+}
+.headerBox2{
+    width: 60%;
+    height: 150px;
+    float: left;
+}
+.headerInnerBox{
+    width: 20%;
+    height: 150px;
+    float: left;
+    font-size: 20px;
+}
+
+.logo{
+  position: relative;
+    top: 50px;
+    left: 100px;
+}
+.tabs{
+    position: relative;
+    top: 60px;
+}
+.tabs:hover{
+    text-decoration: underline;
+    text-decoration-thickness: 5px;
+    text-decoration-color: #FF5A5A;
+    cursor: pointer;
+}
+
+.btn{
+       position: relative;
+    top: 55px;
+    font-size: 14px;
+    font-weight: bolder;
+    padding: 7px 20px; 
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+}
+
+.section1{
+    width: 100%;
+    height: 100vh;
+}
+.sec1Box1{
+    width: 80%;
+    height: 90vh;
+    background-color: #FF5A5A;
+    margin: auto;
+    position: relative;
+    left: -50px;
+    top: 100px;
+}
+.sec1InnerBox1{
+    width: 100%;
+    height: 100%;
+    background-image: url(./side-view-businesswomen-using-si.jpg);
+    background-size: cover;
+    background-position-y: -50px;
+     position: relative;
+    left: 80px;
+    top: -100px;
+    /* z-index: 1000; */
+
+}
+
+.section2{
+    width: 100%;
+    height: 200vh;
+    background-color: #293331;
+}
+
+.courseHeading{
+    font-size: 50px;
+    white-space: pre;
+}
+
+.coursesBox{
+    width: 600px;
+    height: 600px;
+    background-color: white;
+padding: 100px;
+box-sizing: border-box;
+position: relative;
+left: 30px;
+top: -200px;
+}
+
+.section2Box2{
+    width: 100%;
+    height: 500px;
+}
+.sec2InnerBox2{
+    width: 30%;
+    height:400px;
+    float: left;
+    box-shadow: 0px 0px 1px 2px rgb(120, 120, 120);
+    margin: 20px;
+    background-color: white;
+    box-sizing: border-box;
+    padding: 20px;
+}
+.sec2Circle1{
+    height:120px ;
+    width: 120px ;
+    background-color: #FF5A5A;
+    border-radius: 50%;
+    position: relative;
+    left: 50px;
+}
+.sec2Circle2{
+    height:120px ;
+    width: 120px ;
+    background-color: rgb(0,172,146);
+    border-radius: 50%;
+    position: relative;
+    left: 50px;
+}
+.sec2Circle3{
+    height:120px ;
+    width: 120px ;
+    background-color: #FF5A5A;
+    border-radius: 50%;
+    position: relative;
+    left: 50px;
+}
+.image1{
+    height: 70px;
+    width: 60px;
+    position: relative;
+    top: 25px;
+    left: 25px;
+}
+.section3{
+    width: 100%;
+    background-color:#293331 ;
+    padding: 100px;
+    box-sizing: border-box;
+    color: white;
+}
+.courseHeading{
+    font-size: 50px;
+}
+.section4{
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    padding: 20px;
+    background-color: 293331;
+    color: white;
+}
+.section4Box1{
+    width: 270px;
+    height: 400px;
+    background-color: rgba(10,10,10,0.5);
+    box-sizing: border-box;
+    padding: 20px;
+    float: left;
+}
+.psection4Box1{
+    height: 400px;
+    width: 270px;
+    background-image: url(./female-english-teacher-doing-her.jpg);
+    margin: 10px;
+    background-size: cover;
+    background-position-x: center;
+    float: left;
+}
+.section4Box2{
+    width: 270px;
+    height: 400px;
+    background-color: rgba(10,10,10,0.5);
+    box-sizing: border-box;
+    padding: 20px;
+    float: left;
+}
+
+.psection4Box2{
+    height: 400px;
+    width: 270px;
+    background-image: url(./teacher-talking-with-her-student.jpg);
+    margin: 10px;
+    background-position-x: center;
+    background-size: cover;
+    float: left;
+}
+.section4Box3{
+    width: 270px;
+    height: 400px;
+    background-color: rgba(10,10,10,0.5);
+    box-sizing: border-box;
+    padding: 20px;
+    float: left;
+}
+.psection4Box3{
+    height: 400px;
+    width: 270px;
+    background-image: url(./medium-shot-woman-holding-docume.jpg);
+    margin: 10px;
+    background-position-x: center;
+    background-size: cover;
+    float: left;
+}
+.section4Box4{
+    width: 270px;
+    height: 400px;
+    background-color: rgba(10,10,10,0.5);
+    box-sizing: border-box;
+    padding: 20px;
+    float: left;
+}
+.psection4Box4{
+    height: 400px;
+    width: 270px;
+    background-image: url(./vertical-shot-freckled-brunette-young-woman-sits-home-with-credit-card_273609-19077.jpg);
+    margin: 10px;
+    background-position-x: center;
+    background-size: cover;
+    float: left;
+
+}
+.section4Box5{
+    width: 270px;
+    height: 400px;
+    background-color: rgba(10,10,10,0.5);
+    box-sizing: border-box;
+    padding: 20px;
+    float: left;
+}
+.psection4Box5{
+    height: 400px;
+    width: 270px;
+    background-image: url(./woman-working-office_144627-4422.jpg);
+    margin: 10px;
+    background-position-x: center;
+    background-size: cover;
+    float: left;
+}
+.section4Box6{
+    width: 270px;
+    height: 400px;
+    background-color: rgba(10,10,10,0.5);
+    box-sizing: border-box;
+    padding: 20px;
+    float: left;
+}
+.psection4Box6{
+    height: 400px;
+    width: 270px;
+    background-image: url(./virtual-classroom-study-space_23.jpg);
+    margin: 10px;
+    background-position-x: center;
+    background-size: cover;
+    float: left;
+}
+.section4Box7{
+    width: 270px;
+    height: 400px;
+    background-color: rgba(10,10,10,0.5);
+    box-sizing: border-box;
+    padding: 20px;
+    float: left;
+}
+.psection4Box7{
+    height: 400px;
+    width: 270px;
+    background-image: url(./group-three-young-good-looking-s.jpg);
+     margin: 10px;
+    background-position-x: center;
+    background-size: cover;
+    float: left;
+}
+.section4Box8{
+    width: 270px;
+    height: 400px;
+    background-color: rgba(10,10,10,0.5);
+    box-sizing: border-box;
+    padding: 20px;
+    float: left;
+}
+.psection4Box8{
+    height: 400px;
+    width: 270px;
+    background-image: url(./smiley-boy-using-laptop-headphon.jpg);
+    margin: 10px;
+    background-position-x: center;
+    background-size: cover; 
+    float: left;
+}
+.btn1{
+    padding: 10px 20px;
+    background-color: #FF5A5A;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+}.Lmbtn{
+    padding: 10px 50px;
+    color: black;
+    font-size: 17px;
+    border-radius: 5px;
+    border: none;font-weight: bolder;
+    text-transform: capitalize;
+    
+}
+.Lmbtn:hover{
+    padding: 10px 50px;
+    color: white;
+    font-size: 17px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+    text-transform: uppercase;
+}
+.section5{
+    width: 100%;
+    height: 800px;
+    background-color: #293331;
+    padding: 150px;
+    box-sizing: border-box;
+}
+.section5Box{
+    width: 50%;
+    height: 100vh;
+    background-color: aliceblue;
+    float: left;
+    padding: 50px;
+    box-sizing: border-box;
+}
+.png{
+    height: 32px;
+    width: 32px;
+    box-sizing: border-box;
+}
+.nameinput{
+    width: 90%;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid black;
+    padding: 20px;
+    background-color: transparents;
+}
+.btn8{
+    background-color: #FF5A5A;
+    color: white;
+}
+.section6{
+    width: 100%;
+    height: 500px;
+    background-color: #293331;
+    padding: 50px;
+    box-sizing: border-box;
+    color: white;
+}
+.emailipt{
+    width: 50%;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid white;
+    padding: 20px;
+    background-color: transparents;
+}
+.section6inner{
+    width: 50%;
+    float: left;
+}
